@@ -3,6 +3,8 @@ from flask import Flask, render_template
 from numerize.numerize import numerize
 import random
 
+import utils.transport
+import utils.session
 app = Flask(__name__, template_folder='static')
 
 Yt_Ids = [ #channel name   #channel id                 #channel logo url
